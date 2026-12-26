@@ -1,0 +1,304 @@
+/* تنظیمات کلی صفحه */
+
+body {
+    background-color: #f5f5f5;
+    color: #142443;
+    font-family: Tahoma;
+    text-align: right;
+    margin: 0;
+}
+
+/* سربرگ */
+
+header {
+    background-color: #071b3b;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+    border-bottom-style: solid;
+    border-color: #e6bd65;
+}
+
+header h2 {
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 35px;
+    color: #e6bd65;
+}
+
+header p {
+    color: #ffffff;
+}
+
+/* منوی اصلی */
+
+nav {
+    background-color: #102b50;
+    padding: 15px;
+    border-radius:15px;
+}
+
+nav ul {
+    text-align: center;
+}
+
+nav li {
+    display: inline;
+    margin: 15px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #e6bd65;
+    text-decoration: underline;
+}
+
+/* بخش‌های اصلی */
+
+
+section {
+    background-color: #ffffff;
+    margin: 20px;
+    padding: 25px;
+    text-align: right;
+}
+section h1{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+section h2 {
+    color: #c69b43;
+    text-align: center;
+}
+
+section h3 {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: #102b50;
+}
+
+/* معرفی صفحه اصلی */
+
+#home-intro {
+    border-radius: 15px;
+    background-color: #102b50;
+    color: #ffffff;
+    text-align: center;
+}
+
+#home-intro h1 {
+    color: #e6bd65;
+}
+
+#home-intro h3 {
+    color: #ffffff;
+}
+#home-intro a{
+    text-decoration: none;
+    color: #d7dce4;
+}
+#home-intro a:hover{color:gold;}
+#home-intro a:hover{
+    color: #c69b43;
+    font-size: 20px;
+}
+#home-intro a:visited{
+    color: #ecae29;
+}
+
+/* ویژگی‌های مطب */
+
+#features {
+    background-color: #e9edf4;
+    border-radius: 15px;
+}
+
+#features article {
+    border-radius: 15px;
+    background-color: #ffffff;
+    padding: 15px;
+    margin: 15px;
+}
+#feactures h2{font-family: Arial, Helvetica, sans-serif;}
+
+/* درباره ما */
+
+#about {
+    background-color: #ffffff;
+    border-radius: 15px;
+}
+
+#about h3 {
+    color: #c69b43;
+}
+#yama{
+    background-color: #071b3b;
+    padding: 10px;
+    border-radius: 15px;
+}
+.img1{padding: 25px;
+background-color: #89a8d4;
+border-radius: 15px;}
+
+
+/* خدمات */
+
+#services {
+    background-color: #102b50;
+    color: #ffffff;
+    border-radius: 15px;
+background-image: url(media/smile1.png);
+background-repeat: no-repeat;
+}
+
+#services h2,
+#services h3 {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: #e6bd65;
+}
+
+#services li {
+    margin: 10px;
+}
+
+/* جدول */
+
+#table {
+    text-align: center;
+    background-color: #fcfdfd;
+    border-radius: 15px;
+    box-shadow: #071b3b;
+    border-top-style: solid;
+    border-bottom-style:solid ;
+    border-width: 1px;
+}
+
+table {
+    background-color: #d5e0f3;
+    color: #142443;
+    margin: auto;
+    border-radius: 15px;
+    border-color: #071b3b;
+}
+#table h2{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+th {
+    background-color: #0d274b;
+    color: #e6bd65;
+    padding: 10px;
+    border-radius: 15px;
+}
+
+td {
+    padding: 12px;
+}
+
+/* گالری */
+
+#gallery {
+    text-align: center;
+    background-color: #c9d7f0;
+    border-radius: 15px;
+}
+#gallery h2 p{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* رسانه‌ها */
+
+
+
+/* فرم ثبت نوبت */
+
+#registration {
+    background-color: #84a7da;
+    color: #ffffff;
+    border-radius: 15px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    
+}
+
+#registration h2 {
+
+    color: #fafafa;
+}
+
+input,
+select,
+textarea {
+    font-family: Tahoma;
+    padding: 8px;
+    margin: 3px;
+    border-radius: 15px;
+    width: 200px;
+}
+#service{
+    width: 220px;
+    height: 35px;
+}
+#registration input:hover{background-color: #f0f194;}
+#registration select:hover{background-color: #94cff1;}
+#registration textarea:hover{background-color: #f0f194;}
+button {
+    background-color: #e6bd65;
+    color: #071b3b;
+    font-family: Tahoma;
+    padding: 8px;
+    margin: 5px; 
+    border-radius: 15px;
+}
+button:hover{ padding: 10px; background-color: rgb(55, 182, 55);}
+#yy:hover{background-color: rgb(224, 109, 15);}
+
+/* تماس با ما */
+
+#contact {
+    background-color: #e9edf4;
+    font-family: Arial, Helvetica, sans-serif;
+    border-radius: 15px;
+    border-top-style: solid;
+    border-bottom-style:solid ;
+    border-width: 1px;
+}
+
+#contact a {
+    color: #102b50;
+    text-decoration: underline;
+}
+#contact a:hover{ 
+    font-size: 20px;
+    color: #c69b43;
+}
+
+/* فوتر */
+
+footer {
+    background-color: #071b3b;
+    color: #ffffff;
+    text-align: center;
+    padding: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+    border-top-style: solid;
+    border-color: #e6bd65;
+    
+}
+
+footer h3 {
+    color: #e6bd65;
+}
+
+footer a {
+    color: #e6bd65;
+    text-decoration: none;
+}
+footer a:hover{
+font-size: 20px;
+}
+
+footer p {
+    margin: 15px;
+}
